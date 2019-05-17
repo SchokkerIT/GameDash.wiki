@@ -1,1 +1,1 @@
-# Welcome to the GameDash wiki!
+## Welcome to the GameDash wiki!
